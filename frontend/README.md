@@ -1,50 +1,160 @@
-# Welcome to your Expo app 👋
+# आकृति (Akriti) - Kolam Art Explorer
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An innovative mobile application that bridges traditional Indian art with modern technology, allowing users to analyze, learn, and generate beautiful Kolam patterns while understanding their mathematical foundations.
 
-## Get started
+## 🎨 About Kolam
 
-1. Install dependencies
+Kolam is a traditional form of decorative art drawn by using rice flour or chalk powder, primarily practiced in South India. These geometric patterns represent:
 
+- **Mathematical Beauty**: Complex symmetries, fractals, and geometric principles
+- **Cultural Heritage**: 5000+ years of tradition and spiritual significance  
+- **Daily Ritual**: Created fresh every morning to welcome prosperity
+- **Educational Value**: Teaching geometry, symmetry, and pattern recognition
+
+## ✨ Features
+
+### 🔍 **Kolam Analysis**
+- **Image Recognition**: Upload or capture Kolam photos for analysis
+- **Mathematical Analysis**: Detect lines, dots, symmetry patterns, and complexity levels
+- **Cultural Insights**: Learn about historical and regional significance
+- **Offline Mode**: Basic analysis available without internet connection
+
+### 🎯 **Interactive Learning**
+- **Step-by-Step Tutorials**: Learn to draw traditional patterns
+- **Mathematical Principles**: Understand the geometry behind the art
+- **Animated Guides**: Visual demonstrations of construction techniques
+- **Progress Tracking**: Follow your learning journey
+
+### 🎨 **Pattern Generator**
+- **AI-Powered Creation**: Generate unique Kolam designs
+- **Customizable Parameters**: Grid size, symmetry type, complexity level
+- **Mathematical Foundation**: Based on authentic geometric principles
+- **Export Options**: Save and share your creations
+
+### 📱 **Gallery & Collection**
+- **Traditional Designs**: Curated collection of authentic patterns
+- **Regional Variations**: Explore different styles from across India
+- **Detailed Information**: Mathematical principles and cultural context
+- **Filter & Search**: Find patterns by type, region, or complexity
+
+## 🛠 Technical Stack
+
+- **Frontend**: React Native with Expo
+- **Navigation**: Expo Router
+- **UI Components**: Native components with custom styling
+- **Image Processing**: Expo Image Picker & Camera
+- **Offline Support**: Local data storage and sample content
+- **Vector Graphics**: SVG-based pattern rendering
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
+- Expo CLI
+- iOS Simulator or Android Emulator (optional)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone [repository-url]
+   cd yashmit0472-Akriti_Kolam-1fb909b/frontend
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Start the development server**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Run on device/emulator**
+   - iOS: Press `i` or scan QR with Camera app
+   - Android: Press `a` or scan QR with Expo Go
+   - Web: Press `w` for browser preview
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📱 App Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+```
+app/
+├── index.tsx          # Home screen with featured patterns
+├── camera.tsx         # Image capture and analysis
+├── gallery.tsx        # Pattern collection browser
+├── generator.tsx      # AI pattern generation
+├── learn.tsx          # Interactive tutorials
+└── about.tsx          # Cultural and historical info
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+assets/
+├── images/
+│   ├── kolam-*.svg    # Traditional pattern designs
+│   ├── kolam-icon.svg # App icon
+│   └── splash-*.svg   # Loading screen graphics
+└── fonts/             # Custom typography
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🎨 Design Highlights
 
-## Learn more
+### Color Palette
+- **Primary**: Deep Maroon (`#8B0000`) - Traditional and elegant
+- **Accent**: Golden (`#D4AF37`) - Representing prosperity
+- **Background**: Cream (`#FFF8DC`) - Soft and warm
+- **Text**: Various browns for hierarchy and readability
 
-To learn more about developing your project with Expo, look at the following resources:
+### Visual Elements
+- **Traditional Patterns**: Authentic Kolam designs
+- **Mathematical Overlays**: Grid guides and symmetry indicators
+- **Cultural Motifs**: Dot grids, continuous lines, floral elements
+- **Modern UI**: Clean cards, smooth animations, intuitive navigation
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🔧 Configuration
 
-## Join the community
+The app supports various environment configurations in `.env`:
 
-Join our community of developers creating universal apps.
+```env
+EXPO_PUBLIC_BACKEND_URL=http://localhost:8000
+EXPO_PUBLIC_APP_NAME=Akriti - Kolam Art
+EXPO_PUBLIC_VERSION=1.0.0
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📊 Offline Features
+
+The app works seamlessly offline with:
+- **Sample Kolam Collection**: Pre-loaded traditional designs
+- **Mock Analysis**: Simulated pattern analysis results
+- **Tutorial Content**: Complete learning materials available locally
+- **Pattern Generation**: Basic geometric pattern creation
+
+## 📚 Educational Use
+
+Akriti is perfect for:
+- **Mathematics Education**: Teaching geometry and symmetry
+- **Art Classes**: Learning traditional techniques
+- **Cultural Studies**: Understanding Indian heritage
+- **STEM Integration**: Combining art, math, and technology
+
+## 🎯 Recent Improvements
+
+✅ **Removed Emergent branding** - Replaced with authentic Kolam theming
+✅ **Added traditional Kolam images** - Created SVG patterns (Lotus, Sikku, Pulli)
+✅ **Enhanced offline functionality** - Full app experience without backend
+✅ **Improved error handling** - Graceful fallbacks and user feedback
+✅ **Better cultural authenticity** - Accurate descriptions and terminology
+✅ **Mobile-first design** - Optimized for touch interactions
+
+## 📜 Cultural Respect
+
+This app is developed with deep respect for Indian cultural heritage. We strive to:
+- Maintain authenticity in patterns and information
+- Provide accurate cultural and historical context
+- Support traditional artists and communities
+- Promote understanding of mathematical concepts in art
+
+---
+
+**आकृति (Akriti)** - *"Shape, form, and beauty in mathematical harmony"*
+
+*Discover the mathematics in art, preserve cultural heritage, and create beautiful patterns with Akriti.*
