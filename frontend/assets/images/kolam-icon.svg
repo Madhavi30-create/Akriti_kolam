@@ -1,0 +1,40 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#8B0000" rx="64"/>
+  
+  <!-- Inner background -->
+  <rect x="32" y="32" width="448" height="448" fill="#FFF8DC" rx="32"/>
+  
+  <!-- Central Kolam pattern -->
+  <g transform="translate(256,256)">
+    <!-- Dot grid -->
+    <circle cx="-80" cy="-80" r="6" fill="#8B0000"/>
+    <circle cx="0" cy="-80" r="6" fill="#8B0000"/>
+    <circle cx="80" cy="-80" r="6" fill="#8B0000"/>
+    <circle cx="-80" cy="0" r="6" fill="#8B0000"/>
+    <circle cx="0" cy="0" r="6" fill="#8B0000"/>
+    <circle cx="80" cy="0" r="6" fill="#8B0000"/>
+    <circle cx="-80" cy="80" r="6" fill="#8B0000"/>
+    <circle cx="0" cy="80" r="6" fill="#8B0000"/>
+    <circle cx="80" cy="80" r="6" fill="#8B0000"/>
+    
+    <!-- Connecting lines forming traditional Kolam pattern -->
+    <path d="M -120 -40 Q -80 -120 -40 -40 Q 0 -120 40 -40 Q 80 -120 120 -40" 
+          stroke="#D4AF37" stroke-width="4" fill="none"/>
+    <path d="M -120 40 Q -80 120 -40 40 Q 0 120 40 40 Q 80 120 120 40" 
+          stroke="#D4AF37" stroke-width="4" fill="none"/>
+    <path d="M -40 -120 Q -120 -80 -40 -40 Q -120 0 -40 40 Q -120 80 -40 120" 
+          stroke="#D4AF37" stroke-width="4" fill="none"/>
+    <path d="M 40 -120 Q 120 -80 40 -40 Q 120 0 40 40 Q 120 80 40 120" 
+          stroke="#D4AF37" stroke-width="4" fill="none"/>
+    
+    <!-- Central decorative element -->
+    <circle cx="0" cy="0" r="25" fill="none" stroke="#8B0000" stroke-width="3"/>
+    <path d="M 0 0 m -15 -15 Q 0 -25 15 -15 Q 25 0 15 15 Q 0 25 -15 15 Q -25 0 -15 -15 Z" 
+          fill="#FFE4B5" stroke="#8B4513" stroke-width="2"/>
+  </g>
+  
+  <!-- App name in Devanagari -->
+  <text x="256" y="420" text-anchor="middle" font-family="serif" font-size="36" font-weight="bold" fill="#8B0000">आकृति</text>
+  <text x="256" y="450" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="500" fill="#D4AF37">Akriti</text>
+</svg>

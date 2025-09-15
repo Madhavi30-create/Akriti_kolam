@@ -1,0 +1,49 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#000"/>
+  
+  <!-- Traditional Kolam splash design -->
+  <g transform="translate(200,200)">
+    <!-- Outer ring -->
+    <circle cx="0" cy="0" r="150" fill="none" stroke="#D4AF37" stroke-width="3" opacity="0.6"/>
+    
+    <!-- Dot grid - traditional 9-dot pattern -->
+    <g fill="#D4AF37" opacity="0.8">
+      <circle cx="-60" cy="-60" r="4"/>
+      <circle cx="0" cy="-60" r="4"/>
+      <circle cx="60" cy="-60" r="4"/>
+      <circle cx="-60" cy="0" r="4"/>
+      <circle cx="0" cy="0" r="4"/>
+      <circle cx="60" cy="0" r="4"/>
+      <circle cx="-60" cy="60" r="4"/>
+      <circle cx="0" cy="60" r="4"/>
+      <circle cx="60" cy="60" r="4"/>
+    </g>
+    
+    <!-- Traditional Kolam connecting lines -->
+    <g stroke="#FFE4B5" stroke-width="3" fill="none" opacity="0.9">
+      <!-- Horizontal curves -->
+      <path d="M -90 -30 Q -60 -90 -30 -30 Q 0 -90 30 -30 Q 60 -90 90 -30"/>
+      <path d="M -90 30 Q -60 90 -30 30 Q 0 90 30 30 Q 60 90 90 30"/>
+      
+      <!-- Vertical curves -->
+      <path d="M -30 -90 Q -90 -60 -30 -30 Q -90 0 -30 30 Q -90 60 -30 90"/>
+      <path d="M 30 -90 Q 90 -60 30 -30 Q 90 0 30 30 Q 90 60 30 90"/>
+      
+      <!-- Central flower pattern -->
+      <g stroke="#D4AF37" stroke-width="2" fill="#FFE4B5" opacity="0.7">
+        <path d="M 0 -25 Q -18 -18 -25 0 Q -18 18 0 25 Q 18 18 25 0 Q 18 -18 0 -25 Z"/>
+        <path d="M -18 -18 Q -25 -7 -18 7 Q -7 -7 7 7 Q 18 -7 18 -18 Q 7 -25 -7 -18 Q -18 -25 -18 -18 Z"/>
+      </g>
+    </g>
+    
+    <!-- Animated elements for loading effect -->
+    <g stroke="#D4AF37" stroke-width="2" fill="none">
+      <circle cx="0" cy="0" r="80" opacity="0.3">
+        <animate attributeName="opacity" values="0.3;0.8;0.3" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="100" opacity="0.2">
+        <animate attributeName="opacity" values="0.2;0.6;0.2" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+</svg>
